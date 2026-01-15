@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">音量控制器</string>
+    
+    <!-- 主界面 -->
+    <string name="media_volume">媒体音量</string>
+    <string name="ringer_volume">铃声音量</string>
+    <string name="notification_volume">通知音量</string>
+    <string name="quick_mute">快速静音</string>
+    <string name="settings">设置</string>
+    
+    <!-- 权限 -->
+    <string name="permission_audio_title">音频权限</string>
+    <string name="permission_audio_description">需要音频修改权限来调节系统音量</string>
+    <string name="grant_permission">授予权限</string>
+    <string name="permission_denied">权限被拒绝</string>
+    
+    <!-- 设置 -->
+    <string name="about">关于</string>
+    <string name="version">版本 1.0</string>
+    
+    <!-- 音量状态 -->
+    <string name="volume_muted">静音</string>
+    <string name="volume_vibrate">振动</string>
+    <string name="volume_normal">正常</string>
+    
+    <!-- QuickSettings 磁贴 -->
+    <string name="tile_label">音量控制</string>
+</resources>
